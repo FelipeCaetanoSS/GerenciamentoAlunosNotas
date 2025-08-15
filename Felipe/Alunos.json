@@ -1,0 +1,222 @@
+{
+    "Carlos Santos": {
+        "idade": 18,
+        "email": "carlos@gmail.com",
+        "telefone": "5562623323",
+        "turma": "Sala 103",
+        "materias": {
+            "Matemática": {
+                "nota": 6.0
+            }
+        }
+    },
+    "Ana Oliveira": {
+        "idade": 19,
+        "email": "ana.oliveira@gmail.com",
+        "telefone": "5561998765432",
+        "turma": "Turma 43",
+        "materias": {
+            "Matemática": {
+                "nota": 8.0
+            }
+        }
+    },
+    "Paulo Costa": {
+        "idade": 17,
+        "email": "paulo.costa@gmail.com",
+        "telefone": "5561991122334",
+        "turma": "Turma 213",
+        "materias": {
+            "Matemática": {
+                "nota": 7.5
+            }
+        }
+    },
+    "Juliana Lima": {
+        "idade": 18,
+        "email": "juliana.lima@gmail.com",
+        "telefone": "5561996677889",
+        "turma": "Turma 10",
+        "materias": {
+            "Matemática": {
+                "nota": 9.0
+            }
+        }
+    },
+    "Marcos Silva": {
+        "idade": 17,
+        "email": "marcos.silva@gmail.com",
+        "telefone": "5562622222",
+        "turma": "Turma 43",
+        "materias": {
+            "Matemática": {
+                "nota": 6.0
+            }
+        }
+    },
+    "Gabriela Rocha": {
+        "idade": 18,
+        "email": "gabriela.rocha@gmail.com",
+        "telefone": "5562625555",
+        "turma": "Sala 27",
+        "materias": {
+            "Matemática": {
+                "nota": 6.5
+            }
+        }
+    },
+    "Beatriz Martins": {
+        "idade": 20,
+        "email": "beatriz.martins@gmail.com",
+        "telefone": "5562627777",
+        "turma": "Turma 43",
+        "materias": {
+            "Matemática": {
+                "nota": 9.0
+            }
+        }
+    },
+    "Ricardo Costa": {
+        "idade": 19,
+        "email": "ricardo.costa@gmail.com",
+        "telefone": "5562628888",
+        "turma": "Turma 213",
+        "materias": {
+            "Matemática": {
+                "nota": 6.5
+            }
+        }
+    },
+    "Lucas Souza": {
+        "idade": 17,
+        "email": "lucas.souza@gmail.com",
+        "telefone": "5562629999",
+        "turma": "Turma 10",
+        "materias": {
+            "Matemática": {
+                "nota": 7.5
+            }
+        }
+    },
+    "Mariana Rodrigues": {
+        "idade": 18,
+        "email": "mariana.rodrigues@gmail.com",
+        "telefone": "5562630000",
+        "turma": "Sala 27",
+        "materias": {
+            "Matemática": {
+                "nota": 6.0
+            }
+        }
+    },
+    "Carlos Lima": {
+        "idade": 19,
+        "email": "carlos.lima@gmail.com",
+        "telefone": "5562631111",
+        "turma": "Sala 103",
+        "materias": {
+            "Matemática": {
+                "nota": 9.5
+            }
+        }
+    },
+    "Patrícia Almeida": {
+        "idade": 18,
+        "email": "patricia.almeida@gmail.com",
+        "telefone": "5562632222",
+        "turma": "Turma 43",
+        "materias": {
+            "Matemática": {
+                "nota": 8.0
+            }
+        }
+    },
+    "Roberta Santos": {
+        "idade": 20,
+        "email": "roberta.santos@gmail.com",
+        "telefone": "5562633333",
+        "turma": "Turma 213",
+        "materias": {
+            "Matemática": {
+                "nota": 7.0
+            }
+        }
+    },
+    "Marcelo Costa": {
+        "idade": 17,
+        "email": "marcelo.costa@gmail.com",
+        "telefone": "5562634444",
+        "turma": "Turma 10",
+        "materias": {
+            "Matemática": {
+                "nota": 5.5
+            }
+        }
+    },
+    "Vitoria Pereira": {
+        "idade": 19,
+        "email": "vitoria.pereira@gmail.com",
+        "telefone": "5562635555",
+        "turma": "Sala 27",
+        "materias": {
+            "Matemática": {
+                "nota": 7.0
+            }
+        }
+    },
+    "Thiago Oliveira": {
+        "idade": 18,
+        "email": "thiago.oliveira@gmail.com",
+        "telefone": "5562636666",
+        "turma": "Sala 103",
+        "materias": {
+            "Matemática": {
+                "nota": 8.0
+            }
+        }
+    },
+    "Gustavo Martins": {
+        "idade": 17,
+        "email": "gustavo.martins@gmail.com",
+        "telefone": "5562637777",
+        "turma": "Turma 43",
+        "materias": {
+            "Matemática": {
+                "nota": 6.0
+            }
+        }
+    },
+    "Larissa Silva": {
+        "idade": 18,
+        "email": "larissa.silva@gmail.com",
+        "telefone": "5562638888",
+        "turma": "Turma 213",
+        "materias": {
+            "Matemática": {
+                "nota": 8.5
+            }
+        }
+    },
+    "Daniela Rocha": {
+        "idade": 19,
+        "email": "daniela.rocha@gmail.com",
+        "telefone": "5562639999",
+        "turma": "Turma 10",
+        "materias": {
+            "Matemática": {
+                "nota": 9.9
+            }
+        }
+    },
+    "Emanuel Costa": {
+        "idade": 17,
+        "email": "emanuel.costa@gmail.com",
+        "telefone": "5562640000",
+        "turma": "Sala 27",
+        "materias": {
+            "Matemática": {
+                "nota": 9.9
+            }
+        }
+    }
+}
